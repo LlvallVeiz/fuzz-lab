@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+fuzz-out/
+coverage.png
